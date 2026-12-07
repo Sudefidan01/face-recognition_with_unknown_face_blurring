@@ -1,0 +1,7 @@
+opencv-python
+numpy
+mtcnn
+tensorflow
+onnxruntime
+# Optional: only needed for the dlib-based recognizer (fr_dlib.py)
+face_recognition
